@@ -1,1 +1,1 @@
-# lector-go
+Actualizaciones de una app personal.
