@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lector GO//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270219-9r17vm@lector-go
+DTSTAMP:20261230T170000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Tour de GO: Alola
+LOCATION:Kaohsiung
+DESCRIPTION:Pokémon GO\nHasta 9 pases de incursión gratis al día\nHuevo
+ s a mitad de distancia\nHasta 6 intercambios especiales y a mitad de polv
+ os\nInvestigación especial con Código Cero\nCon entrada
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lector GO//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270117-1ka57e9@lector-go
+DTSTAMP:20261230T170000Z
+DTSTART:20270117T140000
+DTEND:20270117T170000
+SUMMARY:Inteleon: Día de Combate Max
+LOCATION:Asia y Oceanía
+DESCRIPTION:Pokémon GO\nRepetición para las zonas donde falló el evento
+ \nTodos los Puntos de Poder con combates Gigamax\n8× Partículas Max en 
+ los Puntos de Poder
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lector GO//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261211-rracjb@lector-go
+DTSTAMP:20261230T170000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270901
+SUMMARY:Blue Pokémon Jet
+LOCATION:Aeropuertos de Japón
+DESCRIPTION:Pokémon GO\nChubu\, Noto\, Hiroshima\, Okayama\, Itami\, Kans
+ ai y Kobe\nUna incursión al día por Gimnasio\, con fondo de lugar\nInve
+ stigación temporal al visitar el aeropuerto
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

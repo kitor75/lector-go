@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lector GO//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261207-1j2bng4@lector-go
+DTSTAMP:20261230T170000Z
+DTSTART:20261207T100000
+DTEND:20270131T200000
+SUMMARY:Verano en el sur
+LOCATION:Sudamérica y Oceanía
+DESCRIPTION:Pokémon GO\nInvestigación temporal gratis en Argentina\, Aus
+ tralia\, Bolivia\, Brasil\, Chile\, Nueva Zelanda\, Paraguay\, Perú y Ur
+ uguay\nBúsqueda por la ciudad en Melbourne\, Buenos Aires\, Río de Jane
+ iro y Santiago
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

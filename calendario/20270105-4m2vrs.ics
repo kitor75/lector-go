@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lector GO//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270105-4m2vrs@lector-go
+DTSTAMP:20261230T170000Z
+DTSTART:20270105T100000
+DTEND:20270111T200000
+SUMMARY:Maratón invernal: Calentamiento
+DESCRIPTION:Pokémon GO\nMás shiny de Machop y Scraggy\nPase de GO\, nive
+ l 10: doble de PX al girar Poképaradas\nPase de GO\, nivel 20: Huevos a 
+ mitad de distancia
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

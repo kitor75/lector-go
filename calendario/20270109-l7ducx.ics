@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lector GO//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270109-l7ducx@lector-go
+DTSTAMP:20261230T170000Z
+DTSTART:20270109T140000
+DTEND:20270109T170000
+SUMMARY:Froslass: Día de supermegaincursiones
+DESCRIPTION:Pokémon GO\nHasta 6 pases de incursión gratis en Gimnasios\n
+ Más shiny de Froslass\nFroslass sale con el meganivel 1 desbloqueado\nHa
+ sta 20 pases remotos\, del sáb 9 a la 1:00 al dom 10 a las 5:00
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

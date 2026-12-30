@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lector GO//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270102-l3g92f@lector-go
+DTSTAMP:20261230T170000Z
+DTSTART:20270102T140000
+DTEND:20270102T170000
+SUMMARY:Treecko: Día de la Comunidad clásico
+DESCRIPTION:Pokémon GO\nTriple de PX por captura\nEl Incienso dura 3 hora
+ s\nLos Módulos Cebo duran 1 hora y atraen a Treecko\, hasta las 21:00\nS
+ orpresa al sacar instantáneas
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

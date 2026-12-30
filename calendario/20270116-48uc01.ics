@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lector GO//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270116-48uc01@lector-go
+DTSTAMP:20261230T170000Z
+DTSTART:20270116T140000
+DTEND:20270116T170000
+SUMMARY:Charcadet: Día de la Comunidad
+DESCRIPTION:Pokémon GO\nTriple de polvos por captura\nDoble de caramelos 
+ por captura\nDoble de probabilidad de Caramelos ++ desde el nivel 31\nEl 
+ Incienso dura 3 horas\nLos Módulos Cebo duran 1 hora y atraen a Charcade
+ t\, hasta las 21:00\nUn intercambio especial más\, hasta las 21:00\nInte
+ rcambios a mitad de polvos\, hasta las 21:00\nSorpresa al sacar instantá
+ neas
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
