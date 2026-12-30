@@ -1,1 +1,33 @@
-Actualizaciones de una app personal.
+Actualizaciones de una app personal, gratuita y sin anuncios.
+
+## Créditos
+
+- Eventos: [LeekDuck.com](https://leekduck.com), por medio de [ScrapedDuck](https://github.com/bigfoott/ScrapedDuck)
+- Ranking: [DialgaDex](https://www.dialgadex.com)
+- Dibujos: [PokeAPI](https://github.com/PokeAPI/sprites) y [PokeMiners](https://github.com/PokeMiners/pogo_assets)
+- Iconos de tipo: [partywhale/pokemon-type-icons](https://github.com/partywhale/pokemon-type-icons), licencia MIT, © 2022 James Watkins
+- Fotos de ciudades: Wikimedia Commons (autor y licencia de cada una en su página)
+  - [Atlanta](https://commons.wikimedia.org/wiki/File:A2ATL20250614-0721_%28cropped%29.jpg)
+  - [Auckland](https://commons.wikimedia.org/wiki/File:Auckland_skyline_-_May_2024_%282%29.jpg)
+  - [Birmingham](https://commons.wikimedia.org/wiki/File:Birmingham_Skyline_from_the_West.jpg)
+  - [Bolonia](https://commons.wikimedia.org/wiki/File:Asinelli_e_Garisenda.jpg)
+  - [Chicago](https://commons.wikimedia.org/wiki/File:Chicago_River_ferry_b.jpg)
+  - [Johannesburgo](https://commons.wikimedia.org/wiki/File:Johannesburg_skyline_2017.jpg)
+  - [Lima](https://commons.wikimedia.org/wiki/File:Miraflores_2023.jpg)
+  - [Lisboa](https://commons.wikimedia.org/wiki/File:Lisbon_%2836831596786%29_%28cropped%29.jpg)
+  - [Londres](https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg)
+  - [Melbourne](https://commons.wikimedia.org/wiki/File:Melbourne_skyline_sor.jpg)
+  - [Milwaukee](https://commons.wikimedia.org/wiki/File:Milwaukee_Skyline_w_New_NW_Mutual_Building_2025_by_Isaac_Rowlett.jpg)
+  - [Monterrey](https://commons.wikimedia.org/wiki/File:Cerro_de_La_Silla_on_a_warm_day_%28Unsplash%29.jpg)
+  - [Mérida, México](https://commons.wikimedia.org/wiki/File:Monumento_a_la_patria.jpg)
+  - [Porto Alegre](https://commons.wikimedia.org/wiki/File:IBPA_17398_-_Vista_a%C3%A9rea_da_Orla_Moacyr_Scliar%2C_na_capital._O_-_2018-10-02_-_Luciano_Lanes-PMPA_%28cropped%29.jpg)
+  - [Praga](https://commons.wikimedia.org/wiki/File:Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg)
+  - [Río de Janeiro](https://commons.wikimedia.org/wiki/File:P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg)
+  - [San Antonio](https://commons.wikimedia.org/wiki/File:Alamo_pano.jpg)
+  - [San Diego](https://commons.wikimedia.org/wiki/File:La_Jolla_Shores_view_%28cropped%29.jpg)
+  - [Santiago de Chile](https://commons.wikimedia.org/wiki/File:Palacio_de_La_Moneda_-_miguelreflex.jpg)
+  - [Seattle](https://commons.wikimedia.org/wiki/File:Seattle_Center_as_night_falls.jpg)
+  - [Singapur](https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_%28I%29.jpg)
+  - [Sídney](https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg)
+  - [Toronto](https://commons.wikimedia.org/wiki/File:Toronto_Skyline_from_Snake_Island%2C_September_11_2026_%2801%29.jpg)
+  - [Utrecht](https://commons.wikimedia.org/wiki/File:Utrecht_Canals_Aerial_View_-_July_2006.jpg)
