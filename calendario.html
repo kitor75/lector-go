@@ -1,0 +1,17 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="color-scheme" content="light dark"><title>Añadir al calendario</title>
+<style>*{box-sizing:border-box}body{margin:0;min-height:100dvh;display:grid;place-content:center;gap:10px;padding:24px;font:17px/1.35 -apple-system,system-ui,sans-serif;text-align:center;background:light-dark(#f2f5f5,#0b1719);color:light-dark(#17363b,#e8f3f3)}h1{margin:0;font-size:24px;line-height:1.2}p{margin:0 0 14px;opacity:.75}a{display:block;padding:16px 26px;border-radius:20px;font-weight:700;text-decoration:none;background:light-dark(#0f6e75,#5fd2c4);color:light-dark(#fff,#0b1719)}a+a{background:none;color:inherit;opacity:.7}</style>
+<h1 id="t"></h1><p id="c"></p><a id="go">Añadir a Calendario</a><a id="otra">Otra forma</a>
+<script>
+// El evento viene detrás de la almohadilla, así que no sale del teléfono: [título, empieza, acaba, lugar, notas, clave, empieza y acaba en hora universal]
+const $ = id => document.getElementById(id);
+try {
+  const [t, a, z, at, d, k, ua, uz] = JSON.parse(decodeURIComponent(location.hash.slice(1))).map(String), ok = /^\d{8}(T\d{6})?$/; if (!ok.test(a) || !ok.test(z)) throw 0;
+  const x = s => s.replace(/[\\;,]/g, '\\$&').replace(/\r?\n/g, '\\n'), when = v => (v.length === 8 ? ';VALUE=DATE:' : ':') + v, size = c => new TextEncoder().encode(c).length;
+  const fold = s => { let o = '', n = 0; for (const c of s) { if (n + size(c) > 74) { o += '\r\n '; n = 1; } o += c; n += size(c); } return o; };
+  const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Lector GO//ES', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT', `UID:${k.replace(/[^\w-]/g, '')}@lector-go`, 'DTSTAMP:' + new Date().toISOString().slice(0, 19).replace(/[-:]/g, '') + 'Z', 'DTSTART' + when(a), 'DTEND' + when(z), 'SUMMARY:' + x(t), ...(at ? ['LOCATION:' + x(at)] : []), 'DESCRIPTION:' + x(d), 'TRANSP:TRANSPARENT', 'END:VEVENT', 'END:VCALENDAR'].map(fold).join('\r\n') + '\r\n';
+  const day = v => new Date(+v.slice(0, 4), v.slice(4, 6) - 1, +v.slice(6, 8), +(v.slice(9, 11) || 0), +(v.slice(11, 13) || 0)), f = day(a);
+  $('t').textContent = t; $('c').textContent = f.toLocaleDateString('es', {weekday: 'long', day: 'numeric', month: 'long'}) + (a.length > 8 ? ', ' + f.toLocaleTimeString('es', {hour: 'numeric', minute: '2-digit'}) : '') + (at ? ', ' + at : '');
+  $('go').href = URL.createObjectURL(new Blob([ics], {type: 'text/calendar;charset=utf-8'}));
+  $('otra').href = 'https://ics.agical.io/?' + Object.entries({subject: t, dtstart: ua, dtend: uz, location: at, description: d, reminder: 0}).map(([n, v]) => n + '=' + encodeURIComponent(v)).join('&');
+} catch { $('t').textContent = 'Vuelve a la app y toca otra vez'; $('go').hidden = $('otra').hidden = true; $('go').style.display = $('otra').style.display = 'none'; }
+</script></html>
