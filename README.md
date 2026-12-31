@@ -3,7 +3,7 @@ Actualizaciones de una app personal, gratuita y sin anuncios.
 ## Créditos
 
 - Eventos: [LeekDuck.com](https://leekduck.com), por medio de [ScrapedDuck](https://github.com/bigfoott/ScrapedDuck)
-- Ranking: [DialgaDex](https://www.dialgadex.com)
+- Ranking: [DialgaDex](https://www.dialgadex.com); oscuros disponibles: [PvPoke](https://github.com/pvpoke/pvpoke)
 - Dibujos: [PokeAPI](https://github.com/PokeAPI/sprites) y [PokeMiners](https://github.com/PokeMiners/pogo_assets)
 - Iconos de tipo: [partywhale/pokemon-type-icons](https://github.com/partywhale/pokemon-type-icons), licencia MIT, © 2022 James Watkins
 - Fotos de ciudades: Wikimedia Commons (autor y licencia de cada una en su página)
